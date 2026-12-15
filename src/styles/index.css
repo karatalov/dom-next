@@ -1,4 +1,4 @@
-@import './vars.css';
+@import "./vars.css";
 
 *,
 *::before,
@@ -127,7 +127,7 @@ blockquote::before,
 blockquote::after,
 q::before,
 q::after {
-  content: '';
+  content: "";
 }
 
 table {
@@ -168,7 +168,7 @@ body {
 
 .container {
   width: 100%;
-  max-width: 1280px;
+  max-width: 1680px;
   margin: 0 auto;
   padding: 0 20px;
   container-type: inline-size;
