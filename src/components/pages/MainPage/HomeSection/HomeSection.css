@@ -1,0 +1,74 @@
+#home-section {
+  background-image: url("public/home-section/home-fon.png");
+  width: 100%;
+  height: 700px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 100px 0;
+  .home-section {
+    h1 {
+      font-family: var(--font-mon);
+      font-weight: 500;
+      font-style: Medium;
+      font-size: 45px;
+      color: black;
+      line-height: 100%;
+      letter-spacing: 0%;
+      text-transform: uppercase;
+      margin-bottom: 50px;
+      #span {
+        color: #ffb300;
+        font-family: var(--font-mon);
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 45px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+    }
+    p {
+      font-family: var(--font-mon);
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 22px;
+      color: black;
+      line-height: 130%;
+      letter-spacing: 0%;
+      margin-bottom: 40px;
+      #span1 {
+        font-family: var(--font-mon);
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 22px;
+        color: #ffb300;
+        line-height: 130%;
+        letter-spacing: 0%;
+        transition: ease-in-out(10s);
+        &:hover {
+          cursor: pointer;
+        }
+      }
+    }
+    button {
+      font-family: var(--font-mon);
+      font-weight: 500;
+      font-style: Medium;
+      font-size: 18px;
+      color: #44444e;
+      line-height: 130%;
+      letter-spacing: 4%;
+      text-align: center;
+      width: 461px;
+      height: 95px;
+      border-radius: 60px;
+      background: radial-gradient(
+        106.03% 136.67% at 50% 0%,
+        #ffc400 0%,
+        #ff9900 100%
+      );
+    }
+  }
+}
